@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN" data-desk-entry-pending>
+<html lang="zh-CN" data-desk-entry-pending data-desk-wallpaper style="--desk-wallpaper-image:url('wallpaper.jpg')">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -15119,19 +15119,13 @@ window.FermentationHomeworkMap = Object.freeze({
 
   async function display(blob) {
     const previous = imageURL;
-    const next = blob instanceof Blob ? URL.createObjectURL(blob) : '';
-    if (next) {
-      const veil = await measureWallpaperVeil(next);
-      root.style.setProperty('--wallpaper-base-veil', veil);
-      root.style.setProperty('--desk-wallpaper-image', 'url("' + next + '")');
-      root.setAttribute('data-desk-wallpaper','');
-    } else {
-      root.removeAttribute('data-desk-wallpaper');
-      root.style.removeProperty('--desk-wallpaper-image');
-      root.style.removeProperty('--wallpaper-base-veil');
-    }
+    const next = blob instanceof Blob ? URL.createObjectURL(blob) : 'wallpaper.jpg';
+    const veil = await measureWallpaperVeil(next);
+    root.style.setProperty('--wallpaper-base-veil', veil);
+    root.style.setProperty('--desk-wallpaper-image', 'url("' + next + '")');
+    root.setAttribute('data-desk-wallpaper','');
     imageURL = next;
-    if (previous) URL.revokeObjectURL(previous);
+    if (previous?.startsWith('blob:')) URL.revokeObjectURL(previous);
   }
 
   function tell(text) {
@@ -19067,7 +19061,7 @@ function renderMaterial(route) {
     const root = document.documentElement;
     const custom = root.hasAttribute('data-desk-wallpaper');
     const property = custom ? root.style.getPropertyValue('--desk-wallpaper-image') : '';
-    const wallpaperUrl = property.match(/^url\(["']?(blob:[^"')]+)["']?\)$/)?.[1] || '';
+    const wallpaperUrl = property.match(/^url\(["']?(blob:[^"')]+|wallpaper\.jpg)["']?\)$/)?.[1] || '';
     if (active && hero === active.hero && wallpaperUrl === active.wallpaperUrl && (!custom || wallpaperUrl)) return;
     active?.close(); active = null;
     if (!hero || (custom && !wallpaperUrl)) return;
