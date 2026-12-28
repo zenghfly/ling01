@@ -11,11 +11,16 @@ BioFinals 是由学生设计和整理的生物工程专业一站式期末备考�
 | 内容 | 在线版 | 本地完整版 |
 | --- | ---: | ---: |
 | 专业相关课程 | 22 门 | 22 门 |
-| 题库记录 | 2,397 条 | 2,397 条 |
+| 题库记录 | 2,458 条 | 2,458 条 |
 | 试卷记录 | 59 条 | 59 条 |
-| 专题资料文档 | 74 条 | 75 条 |
+| 专题资料文档 | 75 条 | 76 条 |
 
 部分试卷是回忆卷或节选。各科收录范围不同，考试范围以当学期任课教师的通知为准。
+
+## 课堂小测与设备专题
+
+- [免疫学课堂小测](https://zenghfly.github.io/ling01/#material/immunology/immune-class-quiz/all)共 67 题，[蛋白质与酶工程课堂小测与思考题](https://zenghfly.github.io/ling01/#material/protein-enzyme/pe-class-quiz/all)共 124 题。可以按章节筛选、逐题查看解析，或下载整套 HTML 离线练习。
+- [发酵工程与设备复习思考题](https://zenghfly.github.io/ling01/#material/fermentation/ferm-textbook3-review/review)包含教材第 1–7 章的 70 道思考题。后面的设备专题按 15 章编排，可在精简版和分点详答之间切换。新增的 61 道题也能在[课堂题库](https://zenghfly.github.io/ling01/#subject/fermentation/question/classroom)集中练习和导出。
 
 ## ✨ 核心功能
 
