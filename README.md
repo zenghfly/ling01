@@ -11,7 +11,7 @@ BioFinals 是由学生设计和整理的生物工程专业一站式期末备考�
 | 内容 | 在线版 | 本地完整版 |
 | --- | ---: | ---: |
 | 专业相关课程 | 22 门 | 22 门 |
-| 题库记录 | 2,478 条 | 2,478 条 |
+| 题库记录 | 2,485 条 | 2,485 条 |
 | 试卷记录 | 59 条 | 59 条 |
 | 专题资料文档 | 75 条 | 76 条 |
 
@@ -22,7 +22,7 @@ BioFinals 是由学生设计和整理的生物工程专业一站式期末备考�
 - [蛋白质与酶工程内置课件](https://zenghfly.github.io/ling01/#slides/pe)共 523 个阅读页。第二章上、下篇合并为 68 页，第六章 34 页，第八章反应器专题 69 页。可按原 PDF 页码定位。双页课件标有上、下半页，部分实验操作内容以概念提要呈现。
 
 - [免疫学课堂小测](https://zenghfly.github.io/ling01/#material/immunology/immune-class-quiz/all)共 67 题，[蛋白质与酶工程章节重点与课后思考](https://zenghfly.github.io/ling01/#material/protein-enzyme/pe-class-quiz/all)含 8 章、9 个专题、45 条重点和 144 道练习。选择「只看课后思考」可集中复习其中 40 道题。该科题库共 179 题，支持详细版和简略版答案，可统一切换或单独查看某题。可以按章节筛选、逐题查看解析，或下载整套 HTML 离线练习。
-- [发酵工程与设备复习思考题](https://zenghfly.github.io/ling01/#material/fermentation/ferm-textbook3-review/review)包含教材第 1–7 章的 70 道思考题。后面的设备专题按 15 章编排，可在精简版和分点详答之间切换。新增的 61 道题也能在[课堂题库](https://zenghfly.github.io/ling01/#subject/fermentation/question/classroom)集中练习和导出。
+- [发酵工程与设备复习思考题](https://zenghfly.github.io/ling01/#material/fermentation/ferm-textbook3-review/review)包含教材第 1–7 章的 70 道思考题。后面的设备专题按 16 章编排，可在精简版和分点详答之间切换。九章课件的 68 道题也能在[课堂题库](https://zenghfly.github.io/ling01/#subject/fermentation/question/classroom)集中练习和导出。[第十六章](https://zenghfly.github.io/ling01/#material/fermentation/ferm-textbook3-review/review/eq15)收录 1 道多选、6 道思考题和[连续阅读课件](https://zenghfly.github.io/ling01/#slides/fd16/1)。
 
 ## ✨ 核心功能
 
